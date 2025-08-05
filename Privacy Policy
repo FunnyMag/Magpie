@@ -1,0 +1,68 @@
+🛡️ Privacy Policy for Magpie Bot
+Last updated: [August 5, 2025]
+
+Thank you for using our Discord bot Magpie. Your privacy is important to us. This Privacy Policy explains how we collect, use, and protect information through the Bot.
+
+Information We Collect
+The Bot may collect and store the following data:
+
+Discord User ID: For identifying and verifying users.
+
+Guild (Server) ID: To keep track of where the Bot is being used.
+
+Message or Reaction Events: When interacting with the bot (e.g., reacting to verification messages).
+
+Timestamps: For logging when actions occurred.
+
+We do NOT collect:
+
+Your messages (unless explicitly sent to the bot in DMs or command usage)
+
+Personal or sensitive information
+
+Email addresses or passwords
+
+How We Use Your Information
+Your information is used solely for:
+
+Granting verified roles after interaction
+
+Maintaining bot functionality (such as logs or debugging)
+
+Improving the bot’s performance and reliability
+
+We do not share, sell, or use your data for marketing.
+
+Data Retention
+We retain collected data only as long as necessary to operate the Bot effectively. Temporary logs may be stored for debugging or moderation purposes but are routinely cleared.
+
+Third-Party Services
+The Bot runs using the Discord API, which is subject to Discord’s Privacy Policy. We do not use third-party analytics, databases, or cookies.
+
+User Rights
+As a user, you may:
+
+Request deletion of your data (if stored)
+
+Contact us for clarification on data usage
+
+To request data removal, please contact us at: oshrico92@gmail.com or via DM to the bot owner.
+
+Security
+We take reasonable measures to protect your data, including:
+
+Secure bot hosting
+
+Token and API key protection
+
+Limiting bot permissions to the minimum required
+
+Changes to This Policy
+We may update this Privacy Policy as needed. Updates will be reflected by the “Last updated” date above.
+
+Contact
+For any privacy concerns, contact:
+
+Bot Owner: FunnyMag#4643
+
+Email: oshrico92@gmail.com
